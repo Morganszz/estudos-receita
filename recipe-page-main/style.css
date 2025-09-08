@@ -1,0 +1,125 @@
+@font-face {
+    font-family: 'Outfit';
+    src: url(./fonts/outfit/Outfit-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: 'young-serif'; 
+    src: url(./fonts/young-serif/YoungSerif-Regular.ttf);
+}
+
+body {
+    background-color: antiquewhite;
+    font-family: 'outfit', sans-serif;
+    align-items: center;
+}
+
+.tudo {
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    padding: 50px;
+    margin: 50px auto; 
+    color: hsl(24, 5%, 18%);
+}
+
+.omelete {
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    align-items: center;
+    margin: 0 auto 20px auto;
+}
+
+h2, h1 {
+    color: hsl(14, 45%, 36%);
+    font-family: 'young-serif', serif;
+    max-width: 400px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 5%;
+    color: hsl(24, 5%, 18%);
+}
+
+p {
+    font-size: 17px;
+    color: hsl(24, 5%, 18%);
+    margin-bottom: 20px;
+    margin-top: 0;
+}
+.tempo, .tempo-de-preparo  {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    color: hsl(332, 51%, 32%);
+    background-color: hsl(330, 50%, 98%);
+    border-radius: 20px;
+}
+
+.tempo-de-preparo {
+    font-size: 1.5em;
+    padding-left: 35px;
+    padding-top: 15px;
+}
+
+.tempo {
+    padding-bottom: 35px;
+    color: hsl(24, 5%, 18%);
+}
+
+.tempo ul {
+  margin: 0;
+  padding-left: 60px;
+  font-size: 17px;
+  color: hsl(24, 5%, 18%);
+}
+
+.instrucoes {
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+
+table {                 
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th {
+    text-align: left;
+    padding: 12px 0;
+    font-weight: normal;
+}
+
+td {
+  text-align: left;
+  padding: 12px 0;
+  font-weight: bold;
+  color: #6b3e26;
+}
+
+li {
+    margin-left: 23px;
+}
+
+ tr:not(:last-child) {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 14px 0
+} 
+
+ol:not(:last-child) {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 14px 0
+} 
+
+ul:not(:last-child) {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 14px 0
+} 
+
